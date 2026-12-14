@@ -1,0 +1,4 @@
+:8080 {
+    encode gzip
+    reverse_proxy upstream:8080
+}

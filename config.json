@@ -1,0 +1,19 @@
+{
+  "images": {
+    "node": "node:24-alpine",
+    "nginx": "nginx:1.27-alpine",
+    "envoy": "envoyproxy/envoy:v1.33-latest",
+    "caddy": "caddy:2.9-alpine"
+  },
+  "stream": {
+    "tokens": 40,
+    "intervalMs": 50,
+    "expectedFirstTokenMs": 50,
+    "expectedTotalMs": 2000,
+    "warmupRuns": 1,
+    "measuredRuns": 3,
+    "reasoningPauseMs": 16000,
+    "heartbeatIntervalMs": 5000,
+    "clientAbortAtMs": 320
+  }
+}
